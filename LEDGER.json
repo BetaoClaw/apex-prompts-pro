@@ -1,0 +1,55 @@
+{
+  "budget_inicial": 10.00,
+  "budget_atual": 10.00,
+  "cartao_credito": {
+    "saldo_disponivel": 37.00,
+    "titular": "Julio C P Costa",
+    "usado": 0.00
+  },
+  "total_investido": 0.00,
+  "total_receita": 0.00,
+  "roi_percentual": 0.00,
+  "transacoes": [
+    {
+      "timestamp": "2026-02-08T17:30:00Z",
+      "tipo": "relatorio",
+      "valor": 0.00,
+      "descricao": "APEX SPRINT REPORT - Ciclo 12h - Decisao: ITERAR",
+      "estrategia_id": "prompts-interiores-v1",
+      "metricas": {
+        "tempo_decorrido_horas": 11,
+        "vendas": 0,
+        "roi": 0.00,
+        "decisao": "ITERAR"
+      }
+    },
+    {
+      "timestamp": "2026-02-08T06:00:00Z",
+      "tipo": "investimento",
+      "valor": 0.00,
+      "descricao": "Deploy campanha Brasil - Prompts Pro Arquitetura",
+      "estrategia_id": "prompts-interiores-v1"
+    },
+    {
+      "timestamp": "2026-02-08T06:30:00Z",
+      "tipo": "investimento",
+      "valor": 0.00,
+      "descricao": "Pivot estrategico - Distribuicao massiva ativada",
+      "estrategia_id": "prompts-interiores-v1"
+    }
+  ],
+  "estrategias": [
+    {
+      "id": "prompts-interiores-v1",
+      "nome": "Prompts Pro: Arquitetura de Interiores",
+      "investido": 0.00,
+      "receita": 0.00,
+      "status": "ativa",
+      "roi": 0.00,
+      "preco_venda_brl": 47.00,
+      "url_vendas": "https://s6u.tinyfi.sh",
+      "previsao_vendas_72h": 5,
+      "receita_prevista_72h": 235.00
+    }
+  ]
+}

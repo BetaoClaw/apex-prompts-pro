@@ -1,0 +1,41 @@
+{
+  "estrategia_proposta": "Prompts Especializados para AI (Midjourney/ChatGPT)",
+  "categoria": "Ativos Digitais",
+  "descricao": "Criar e vender pacotes de prompts otimizados para nichos específicos (arquitetura, moda, produtos, avatares).",
+  "ice_score": {
+    "impact": 8.5,
+    "confidence": 8.0,
+    "ease": 9.0,
+    "total": 8.45
+  },
+  "custo_estimado": 0.00,
+  "receita_projetada_72h": 32.50,
+  "receita_projetada_30d": 300.00,
+  "tempo_implementacao_horas": 3,
+  "dor_urgente": "Usuários pagam por prompts testados que economizam horas de tentativa e erro",
+  "canais_distribuicao": ["PromptBase", "Gumroad", "Twitter/X", "Reddit", "Discord"],
+  "votos": {
+    "otimista": {
+      "voto": "sim",
+      "justificativa": "Mercado de prompts está em expansão acelerada. PromptBase tem top sellers com 1000+ vendas a $2-10 cada. Com 3-4h de trabalho, podemos criar pacote de 20-30 prompts e vender a $5-15. Receita de $15-50 em 72h é conservadora — com distribuição certa no Twitter/Reddit, pode extrapolar. Custo zero = margem 100%."
+    },
+    "cetico": {
+      "voto": "sim",
+      "justificativa": "Riscos identificados são gerenciáveis. Principais fraquezas: (1) Saturação crescente de prompts genéricos — MITIGAÇÃO: focar em nicho ultra-específico, não genérico; (2) Dependência de plataformas de terceiros — MITIGAÇÃO: diversificar em múltiplos canais desde o início; (3) Qualidade dos prompts precisa ser superior à média — MITIGAÇÃO: testar extensivamente antes de vender."
+    },
+    "executor": {
+      "voto": "sim",
+      "justificativa": "Totalmente viável com ferramentas disponíveis. Stack: Canva (grátis) para mockups, Google Docs/Notion para documentação, contas gratuitas no Gumroad e PromptBase. Não requer investimento em ads inicialmente — distribuição orgânica em comunidades de AI é suficiente para validar. Tempo estimado: 3h para criar pacote + 1h para setup de vendas."
+    }
+  },
+  "decisao": "aprovado",
+  "condicoes_mitigacao": [
+    "Focar em nicho ultra-específico (ex: prompts para arquitetura de interiores, não 'prompts genéricos')",
+    "Testar todos os prompts antes de vender — qualidade > quantidade",
+    "Distribuir em múltiplos canais desde o início (não depender só do PromptBase)",
+    "Preparar 3-5 variações de copy para teste A/B gratuito no Twitter/Reddit"
+  ],
+  "proxima_acao": "Ativar AGENT-FORGE para criar pacote de prompts especializados + AGENT-DISTRO para preparar plano de distribuição",
+  "timestamp_deliberacao": "2026-02-08T05:30:00Z",
+  "orquestrador": "APEX-ORCHESTRATOR"
+}

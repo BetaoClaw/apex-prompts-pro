@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "product": "Planner 2026 Notion - Produtividade Total",
+  "description": "Sistema completo de produtividade no Notion para 2026. Organize projetos, metas, hábitos e vida pessoal/profissional em um só lugar.",
+  "price": 47.00,
+  "currency": "BRL",
+  "includes": [
+    "Dashboard Anual 2026",
+    "Sistema PARA (Projetos, Áreas, Recursos, Arquivos)",
+    "Rastreador de Hábitos",
+    "Gerenciamento de Metas OKR",
+    "Calendário Editorial",
+    "Financeiro Pessoal",
+    "Reading List",
+    "Vida Pessoal (Saúde, Relacionamentos, Lazer)",
+    "10+ templates prontos",
+    "Tutorial em vídeo"
+  ],
+  "features": {
+    "dashboard_2026": {
+      "title": "Dashboard 2026",
+      "description": "Visão geral do ano com metas trimestrais, palavra do ano, e progresso visual"
+    },
+    "sistema_para": {
+      "title": "Sistema PARA",
+      "description": "Baseado no método Tiago Forte: Projetos (com prazos), Áreas (manutenção contínua), Recursos (referências), Arquivos (finalizados)"
+    },
+    "habitos": {
+      "title": "Rastreador de Hábitos",
+      "description": "Track diário, semanal, mensal. Streaks, métricas, visualização em calendário"
+    },
+    "metas_okr": {
+      "title": "Metas OKR",
+      "description": "Objectives and Key Results por trimestre. Progresso automático, deadlines"
+    },
+    "calendario_editorial": {
+      "title": "Calendário Editorial",
+      "description": "Para criadores de conteúdo. Ideias, em andamento, publicado, análise"
+    },
+    "financeiro": {
+      "title": "Financeiro Pessoal",
+      "description": "Controle de gastos, receitas, investimentos, metas financeiras"
+    }
+  },
+  "templates_included": [
+    "Daily Journal",
+    "Weekly Review",
+    "Monthly Review",
+    "Meeting Notes",
+    "Project Brief",
+    "Goal Setting",
+    "Habit Tracker",
+    "Book Notes",
+    "Travel Planner",
+    "Meal Planner"
+  ]
+}

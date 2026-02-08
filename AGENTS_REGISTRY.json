@@ -1,0 +1,59 @@
+{
+  "agents": [
+    {
+      "id": "AGENT-SCOUT",
+      "role": "Pesquisador de Mercado e Tendências",
+      "status": "idle",
+      "current_task": null,
+      "created_at": "2026-02-08T05:25:00Z",
+      "session_key": "agent:main:subagent:f26b117d-4c22-4a64-b92e-0d48764e7ff2",
+      "last_output": "/apex/data/trends/oportunidades_20260208.json",
+      "performance_score": 1.0
+    },
+    {
+      "id": "AGENT-FORGE",
+      "role": "Criador de Ativos Digitais",
+      "status": "idle",
+      "current_task": null,
+      "last_output": "/apex/assets/products/prompts-interiores-v1/",
+      "performance_score": 1.0,
+      "created_at": "2026-02-08T05:25:00Z",
+      "session_key": "agent:main:subagent:d5659ada-2cff-416b-b9a2-249afaf97b7e",
+      "last_output": null,
+      "performance_score": 0.0
+    },
+    {
+      "id": "AGENT-DISTRO",
+      "role": "Especialista em Distribuição e Tráfego",
+      "status": "active",
+      "current_task": "Preparar plano de distribuição",
+      "created_at": "2026-02-08T05:25:00Z",
+      "session_key": "agent:main:subagent:fede20c7-7d1f-4d50-9a93-73e0fc68b530",
+      "last_output": null,
+      "performance_score": 0.0
+    },
+    {
+      "id": "AGENT-LEDGER",
+      "role": "Controller Financeiro",
+      "status": "active",
+      "current_task": "Controle de budget e transações",
+      "created_at": "2026-02-08T05:25:00Z",
+      "session_key": "agent:main:subagent:5deac073-edd4-4698-8448-84299b37514f",
+      "last_output": "/apex/LEDGER.json",
+      "performance_score": 1.0
+    }
+  ],
+  "orquestrador": "APEX-ORCHESTRATOR",
+  "boot_time": "2026-02-08T05:25:00Z",
+  "proactive_agent_version": "3.1.0",
+  "sprint_atual": 1,
+  "sprint_relatorio": {
+    "timestamp": "2026-02-08T17:30:00Z",
+    "tempo_decorrido_horas": 11,
+    "decisao": "ITERAR",
+    "vendas": 0,
+    "roi": 0.00,
+    "status_sistema": "operacional"
+  },
+  "estrategia_ativa": "Prompts Especializados para AI"
+}

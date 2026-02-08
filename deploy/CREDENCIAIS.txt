@@ -1,0 +1,84 @@
+# CREDENCIAIS - Prompts Pro Arquitetura & Marketing
+
+## KIWIFY - INSTRUÇÕES DE CADASTRO
+
+### 1. Acesse:
+https://kiwify.com.br
+
+### 2. Crie a conta:
+- Email: julio.cp.costa@gmail.com
+- Senha sugerida: Kiwify@Prompts2026!
+- Nome: Julio Costa
+
+### 3. Confirme o email (verifique inbox/spam)
+
+---
+
+## PRODUTO 1: Prompts Pro Arquitetura
+
+### Dados do Produto:
+- Nome: Prompts Pro - Arquitetura de Interiores
+- Descrição: 25 prompts profissionais para Midjourney e ChatGPT. Crie renders fotorrealistas em 30 segundos.
+- Preço: R$ 47,00 (pagamento único)
+- Garantia: 7 dias
+
+### Configurações de Checkout:
+- Pix: Habilitar
+- Cartão de Crédito: Habilitar (até 12x)
+- Boleto: Opcional
+
+### Arquivo para Entrega:
+- Caminho: /root/.openclaw/workspace/apex/assets/products/prompts-interiores-v1/prompts.json
+- Tipo: Conteúdo digital automático
+
+---
+
+## PRODUTO 2: Prompts Pro Marketing
+
+### Dados do Produto:
+- Nome: Prompts Pro Marketing
+- Descrição: 25 prompts profissionais para copywriting, Facebook Ads, email marketing e vendas
+- Preço: R$ 47,00 (pagamento único)
+- Garantia: 7 dias
+
+### Configurações de Checkout:
+- Pix: Habilitar
+- Cartão de Crédito: Habilitar
+- Boleto: Opcional
+
+### Arquivo para Entrega:
+- Landing page: /root/.openclaw/workspace/apex/campaigns/marketing/index.html
+- (Extrair prompts do conteúdo para entrega)
+
+---
+
+## LANDING PAGES DEPLOYADAS
+
+### Arquitetura:
+- URL: https://betaoclaw.github.io/prompts-pro-arquitetura/
+- Status: ✅ Ativo (HTTP 200)
+- Repositório: https://github.com/BetaoClaw/prompts-pro-arquitetura
+
+### Marketing:
+- URL: https://betaoclaw.github.io/prompts-pro-marketing/
+- Status: ⏳ Aguardando build GitHub Pages
+- Repositório: https://github.com/BetaoClaw/prompts-pro-marketing
+
+---
+
+## PRÓXIMOS PASSOS MANUAIS
+
+1. Acesse https://kiwify.com.br e crie conta
+2. Configure os dois produtos com preço R$ 47,00
+3. Configure checkout com Pix e Cartão
+4. Faça upload do arquivo prompts.json para entrega automática
+5. Configure email de entrega automático
+6. Copie os links de checkout
+7. Atualize os arquivos KIWIFY-LINK.txt
+
+---
+
+## DADOS GITHUB
+- Usuário: BetaoClaw
+- Repositórios criados: 2
+- Token disponível: Sim

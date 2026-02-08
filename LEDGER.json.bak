@@ -1,0 +1,9 @@
+{
+  "budget_inicial": 10.00,
+  "budget_atual": 10.00,
+  "total_investido": 0.00,
+  "total_receita": 0.00,
+  "roi_percentual": 0.00,
+  "transacoes": [],
+  "estrategias": []
+}

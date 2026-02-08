@@ -1,0 +1,142 @@
+{
+  "produto": "Prompts Pro: Arquitetura de Interiores",
+  "versao": "1.0",
+  "total_prompts": 25,
+  "categoria": "Arquitetura de Interiores e Design",
+  "prompts": [
+    {
+      "id": 1,
+      "titulo": "Análise de Espaço",
+      "prompt": "Atue como um arquiteto de interiores experiente. Analise o seguinte espaço [descreva o ambiente] considerando: proporções, iluminação natural, circulação, e potencialidades. Forneça recomendações de layout otimizado e sugestões de aproveitamento máximo do espaço."
+    },
+    {
+      "id": 2,
+      "titulo": "Paleta de Cores",
+      "prompt": "Crie uma paleta de cores harmoniosa para [tipo de ambiente] no estilo [estilo desejado]. Inclua: cor principal, cores secundárias, cor de destaque, e tons neutros. Para cada cor, indique código hexadecimal, aplicação recomendada e psicologia da cor no espaço."
+    },
+    {
+      "id": 3,
+      "titulo": "Mood Board Conceitual",
+      "prompt": "Desenvolva um mood board conceitual para um projeto de [tipo de ambiente] com o tema [tema/inspiração]. Descreva: conceito central, referências visuais, texturas, materiais sugeridos, e elementos decorativos-chave que traduzem a identidade do projeto."
+    },
+    {
+      "id": 4,
+      "titulo": "Layout de Móveis",
+      "prompt": "Proponha um layout de móveis para [dimensões do cômodo] destinado a [função do espaço]. Considere: fluxo de circulação, zonas de atividade, pontos focais, e ergonomia. Inclua medidas mínimas entre móveis e alternativas de arranjo."
+    },
+    {
+      "id": 5,
+      "titulo": "Iluminação Ambiental",
+      "prompt": "Elabore um projeto de iluminação para [ambiente] de [metros quadrados]. Especifique: tipos de luminárias, temperatura de cor, potência recomendada, camadas de luz (geral, tarefa, destaque), e pontos de instalação elétrica."
+    },
+    {
+      "id": 6,
+      "titulo": "Seleção de Materiais",
+      "prompt": "Recomende materiais para [tipo de superfície/acabamento] em [ambiente]. Avalie: durabilidade, manutenção, custo-benefício, sustentabilidade, e estética. Sugira fornecedores/categorias e alternativas de diferentes faixas de preço."
+    },
+    {
+      "id": 7,
+      "titulo": "Design de Sala",
+      "prompt": "Projete uma sala de [estilo] para [perfil do cliente]. Inclua: distribuição de móveis, soluções de armazenamento, elementos decorativos, paleta de cores, e dicas para criar um ambiente acolhedor e funcional."
+    },
+    {
+      "id": 8,
+      "titulo": "Quarto Otimizado",
+      "prompt": "Desenvolva um conceito para quarto de [tamanho] focado em [objetivo: relaxamento, produtividade, etc.]. Considere: posicionamento da cama, soluções de armazenamento, iluminação, e elementos que promovem bem-estar e conforto."
+    },
+    {
+      "id": 9,
+      "titulo": "Cozinha Funcional",
+      "prompt": "Projete uma cozinha [estilo: americana, integrada, tradicional] com foco em funcionalidade. Defina: triângulo de trabalho, alturas de bancada, armazenamento ergonômico, eletrodomésticos essenciais, e soluções para otimizar o fluxo de preparo."
+    },
+    {
+      "id": 10,
+      "titulo": "Banheiro Transformado",
+      "prompt": "Reimagine um banheiro de [tamanho] com estilo [estilo desejado]. Inclua: distribuição de sanitários, soluções de armazenamento, iluminação adequada, revestimentos, e elementos que maximizam o espaço e o conforto."
+    },
+    {
+      "id": 11,
+      "titulo": "Home Office Produtivo",
+      "prompt": "Crie um projeto de home office em [espaço disponível] que maximize produtividade e bem-estar. Considere: posicionamento da mesa, iluminação natural, ergonomia, soluções de armazenamento, e separação psicológica do espaço residencial."
+    },
+    {
+      "id": 12,
+      "titulo": "Decoração Sustentável",
+      "prompt": "Proponha soluções de design sustentável para [ambiente]. Sugira: materiais eco-friendly, móveis de segunda mão/upcycling, plantas para qualidade do ar, iluminação LED, e práticas que reduzem o impacto ambiental sem comprometer a estética."
+    },
+    {
+      "id": 13,
+      "titulo": "Soluções para Espaços Pequenos",
+      "prompt": "Maximize um espaço de [metros quadrados] com função [uso do espaço]. Apresente: móveis multifuncionais, soluções de armazenamento vertical, espelhos para amplitude, cores que ampliam, e truques de iluminação."
+    },
+    {
+      "id": 14,
+      "titulo": "Estilo Scandinavo",
+      "prompt": "Aplique o estilo escandinavo em [ambiente]. Caracterize: paleta de cores (branco, cinza, madeira clara), materiais naturais, iluminação hygge, móveis de design funcional, e elementos que criam aconchego nórdico."
+    },
+    {
+      "id": 15,
+      "titulo": "Estilo Industrial",
+      "prompt": "Desenvolva um projeto no estilo industrial para [ambiente]. Inclua: elementos estruturais aparentes, metais e concreto, iluminação com lâmpadas filamentadas, mobiliário vintage, e contraste entre rústico e contemporâneo."
+    },
+    {
+      "id": 16,
+      "titulo": "Estilo Minimalista",
+      "prompt": "Crie um ambiente minimalista em [espaço] focado em essencialidade. Defina: paleta monocromática, móveis com linhas limpas, ausência de clutter, soluções de armazenamento oculto, e elementos que trazem calma mental."
+    },
+    {
+      "id": 17,
+      "titulo": "Integração de Áreas",
+      "prompt": "Integre os ambientes [lista de cômodos] de forma harmoniosa. Considere: continuidade visual, piso uniforme, paleta de cores coesa, mobiliário que delimita sem dividir, e fluxo natural entre espaços."
+    },
+    {
+      "id": 18,
+      "titulo": "Texturas e Acabamentos",
+      "prompt": "Combine texturas e acabamentos para criar profundidade em [ambiente] no estilo [estilo]. Sugira: contrastes táteis e visuais, mistura de materiais (madeira, metal, tecido), e camadas que tornam o espaço sensorial e acolhedor."
+    },
+    {
+      "id": 19,
+      "titulo": "Arte e Decoração",
+      "prompt": "Selecione e posicione elementos artísticos para [ambiente] com estilo [estilo]. Inclua: quadros, esculturas, objetos decorativos, regras de proporção e altura, e criação de galerias ou pontos focais visuais."
+    },
+    {
+      "id": 20,
+      "titulo": "Jardinagem Interior",
+      "prompt": "Integre elementos naturais em [ambiente] através de plantas. Sugira: espécies adequadas para [condição de luz], tipos de vasos, posicionamento estratégico, jardins verticais, e benefícios para o bem-estar."
+    },
+    {
+      "id": 21,
+      "titulo": "Reforma Econômica",
+      "prompt": "Proponha uma reforma de baixo custo para [ambiente] com orçamento de R$ [valor]. Priorize: pintura, troca de ferragens, reaproveitamento de móveis, decoração acessível, e mudanças de alto impacto visual com investimento reduzido."
+    },
+    {
+      "id": 22,
+      "titulo": "Acessibilidade no Design",
+      "prompt": "Adapte [ambiente] para acessibilidade e conforto universal. Considere: largura de circulação, alturas adaptadas, piso antiderrapante, iluminação adequada para baixa visão, e design que atenda diferentes capacidades físicas."
+    },
+    {
+      "id": 23,
+      "titulo": "Quarto Infantil",
+      "prompt": "Projete um quarto infantil para criança de [idade] com tema [tema opcional]. Inclua: zonas de atividade (sono, estudo, brincadeira), segurança, armazenamento acessível, possibilidade de atualização com o crescimento, e elementos lúdicos."
+    },
+    {
+      "id": 24,
+      "titulo": "Varanda e Área Externa",
+      "prompt": "Transforme uma varanda/área externa de [tamanho] em um espaço utilizável. Sugira: mobiliário resistente, plantas adequadas, iluminação externa, proteção solar, e criação de ambiente para relaxamento ou convivência."
+    },
+    {
+      "id": 25,
+      "titulo": "Lista de Compras e Orçamento",
+      "prompt": "Baseado no projeto de [ambiente] desenvolvido, crie uma lista completa de compras categorizada por: móveis, acabamentos, decoração, iluminação, e serviços. Inclua estimativa de quantidades e faixa de preço para cada item."
+    }
+  ],
+  "instrucoes_uso": {
+    "como_usar": "Substitua os termos entre [colchetes] pelas informações específicas do seu projeto.",
+    "dicas": [
+      "Seja específico nas descrições do espaço",
+      "Inclua medidas quando possível",
+      "Mencione restrições ou necessidades especiais",
+      "Peça alternativas em diferentes faixas de preço"
+    ]
+  }
+}

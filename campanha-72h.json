@@ -1,0 +1,63 @@
+{
+  "campanha_72h": {
+    "nome": "Lançamento Prompts Pro",
+    "inicio": "2026-02-08",
+    "fim": "2026-02-11",
+    "meta": {
+      "vendas": 10,
+      "receita": 470.00,
+      "alcance": 10000
+    }
+  },
+  "produtos": [
+    {
+      "id": "arq-v1",
+      "nome": "Prompts Pro Arquitetura",
+      "preco": 47.00,
+      "status": "ativo"
+    },
+    {
+      "id": "mkt-v1",
+      "nome": "Prompts Pro Marketing",
+      "preco": 47.00,
+      "status": "ativo"
+    },
+    {
+      "id": "plan-v1",
+      "nome": "Planner 2026 Notion",
+      "preco": 47.00,
+      "status": "ativo"
+    },
+    {
+      "id": "bundle",
+      "nome": "Pack Completo (3 em 1)",
+      "preco": 97.00,
+      "status": "ativo"
+    }
+  ],
+  "canais": {
+    "tiktok": {
+      "handle": "@promptsprobr",
+      "videos_dia": 3,
+      "horarios": ["11:00", "15:00", "20:00"]
+    },
+    "instagram": {
+      "handle": "@promptsprobr",
+      "posts_dia": 2,
+      "stories_dia": 5
+    },
+    "twitter": {
+      "handle": "@promptsprobr",
+      "posts_dia": 5
+    },
+    "linkedin": {
+      "posts_dia": 1
+    }
+  },
+  "kpi": {
+    "ctr": 0.05,
+    "taxa_conversao": 0.02,
+    "ticket_medio": 47.00,
+    "cac": 5.00
+  }
+}

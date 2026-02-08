@@ -1,0 +1,184 @@
+{
+  "version": "2.0",
+  "product": "Prompts Pro: Marketing Digital",
+  "description": "25 prompts profissionais para copywriting, anúncios e estratégia de marketing",
+  "price": 47.00,
+  "currency": "BRL",
+  "prompts": [
+    {
+      "id": "MKT-001",
+      "category": "Copywriting",
+      "title": "Headlines Que Convertem",
+      "prompt": "Crie 10 headlines persuasivas para [PRODUTO/SERVIÇO] usando a fórmula: [Resultado Desejado] + [Tempo/Benefício Específico] + [Gatilho Emocional]. Inclua: 3 com urgência, 3 com escassez, 2 com prova social, 2 com autoridade.",
+      "example": "\"Como [Arquitetos] Aumentam em 300% o Fechamento de Projetos em 30 Dias (Sem Gastar em Ads)\""
+    },
+    {
+      "id": "MKT-002", 
+      "category": "Copywriting",
+      "title": "Estrutura PAS Completa",
+      "prompt": "Escreva uma copy completa usando PAS (Problem-Agitate-Solution) para [PRODUTO]. Problem: descreva a dor específica do público-alvo. Agitate: amplifique a dor com 3 consequências específicas. Solution: apresente o produto como única saída com 3 benefícios mensuráveis.",
+      "example": "Problema: Renders que demoram 6h. Agitação: clientes insatisfeitos, concorrência te supera, burnout. Solução: prompts que geram em 30s."
+    },
+    {
+      "id": "MKT-003",
+      "category": "Copywriting", 
+      "title": "CTAs de Alta Conversão",
+      "prompt": "Crie 15 Calls-to-Action para [PÁGINA/PRODUTO] divididos em: 5 CTAs de escassez (\"Últimas vagas\"), 5 CTAs de ganho (\"Garanta seu acesso\"), 5 CTAs de perda (\"Não perca...\"). Use verbos de ação fortes.",
+      "example": "\"👉 SIM! Quero Criar Renders Profissionais Agora\" vs \"👉 Quero Comprar\""
+    },
+    {
+      "id": "MKT-004",
+      "category": "Facebook Ads",
+      "title": "Ad Copy para Facebook",
+      "prompt": "Crie 3 variações de anúncio para Facebook Ads para [PRODUTO]: 1) Formato storytelling pessoal, 2) Formato lista de benefícios rápidos, 3) Formato pergunta provocativa. Cada um com: headline (40 caracteres), texto principal (125 caracteres), call-to-action.",
+      "example": "Story: \"Há 6 meses eu passava 6h por render...\" Lista: \"3 razões para...\" Pergunta: \"Cansado de...?\""
+    },
+    {
+      "id": "MKT-005",
+      "category": "Facebook Ads",
+      "title": "Audiências para Facebook",
+      "prompt": "Sugira 5 audiências de interesse no Facebook Ads para [NICHO/PRODUTO] com: nome da audiência, interesses específicos (3-5), comportamentos, demografia sugerida. Inclua 1 lookalike e 1 remarketing.",
+      "example": "Interesses: Arquitetura, Design de Interiores, ArchDaily, Decoração, Construção"
+    },
+    {
+      "id": "MKT-006",
+      "category": "Email Marketing",
+      "title": "Sequência de Boas-Vindas",
+      "prompt": "Crie uma sequência de 5 e-mails de onboarding para novos compradores de [PRODUTO]. E-mail 1: Entrega + Quick Win. E-mail 2: Como usar. E-mail 3: Dica avançada. E-mail 4: Case study. E-mail 5: Próximos passos/upsell.",
+      "example": "Email 1: \"Aqui está seu acesso + seu primeiro resultado em 5 minutos\""
+    },
+    {
+      "id": "MKT-007",
+      "category": "Email Marketing",
+      "title": "Email de Recuperação",
+      "prompt": "Escreva 3 e-mails de carrinho abandonado para [PRODUTO]. E-mail 1 (1h depois): Gentil lembrete. E-mail 2 (24h): Escassez/urgência. E-mail 3 (72h): Última chance + bônus. Inclua gatilhos emocionais diferentes em cada.",
+      "example": "Email 2: \"Você esqueceu algo... (e as vagas estão acabando)\""
+    },
+    {
+      "id": "MKT-008",
+      "category": "Conteúdo",
+      "title": "Ideias de Conteúdo Viral",
+      "prompt": "Gere 30 ideias de posts para Instagram/TikTok sobre [TEMA] organizadas em: 10 educativos (como fazer), 10 inspiracionais (motivação), 5 entretenimento (humor/trends), 5 autoridade (cases/resultados). Formato: gancho + desenvolvimento + CTA.",
+      "example": "Educativo: \"3 erros que todo arquiteto comete nos renders\" + Inspiração: \"De 0 a 10 projetos em 3 meses\""
+    },
+    {
+      "id": "MKT-009",
+      "category": "Conteúdo",
+      "title": "Script de Vídeo (VSL)",
+      "prompt": "Escreva um script de VSL (Video Sales Letter) de 3 minutos para [PRODUTO] seguindo: 0-15s Gancho choque, 15-45s Problema/identificação, 45-90s Solução/apresentação, 90-120s Prova social, 120-150s Oferta, 150-180s CTA urgente.",
+      "example": "Gancho: \"Pare de perder clientes por causa de renders ruins...\""
+    },
+    {
+      "id": "MKT-010",
+      "category": "SEO",
+      "title": "Keywords para Blog",
+      "prompt": "Sugira 20 keywords de cauda longa para [NICHO] com: volume de busca estimado, dificuldade (baixa/média/alta), intenção de busca (informacional/comercial), título sugerido de post. Foco em keywords com intenção de compra.",
+      "example": "\"prompts midjourney arquitetura\" - médio volume, baixa competição, intenção comercial"
+    },
+    {
+      "id": "MKT-011",
+      "category": "SEO",
+      "title": "Estrutura de Post de Blog",
+      "prompt": "Crie a estrutura completa de um post de blog otimizado para SEO sobre [TEMA]. Inclua: título H1 otimizado, meta description (160 chars), 5 H2 principais, 3 H3 para cada H2, palavras-chave primária e secundárias, sugestões de internal links.",
+      "example": "H1: \"25 Prompts Midjourney para Arquitetura: Guia Completo 2026\""
+    },
+    {
+      "id": "MKT-012",
+      "category": "Vendas",
+      "title": "Script de Vendas DM",
+      "prompt": "Crie um script de vendas para Instagram/WhatsApp usando a técnica SPIN: Situation (perguntas sobre atual), Problem (identificar dor), Implication (consequências), Need-payoff (apresentar solução). 5 perguntas por etapa.",
+      "example": "Problem: \"Quanto tempo você gasta fazendo renders atualmente?\""
+    },
+    {
+      "id": "MKT-013",
+      "category": "Vendas",
+      "title": "Objeções e Respostas",
+      "prompt": "Liste as 10 objeções mais comuns de compra para [PRODUTO] com respostas persuasivas usando: Acknowledge (validar), Reframe (mudar perspectiva), Story (exemplo real), Close (levar à ação).",
+      "example": "Objeção: \"Está caro.\" Resposta: \"Entendo. Quanto você gasta com renderista por mês? [Reframe] Por R$ 47 você economiza R$ 3.200...\""
+    },
+    {
+      "id": "MKT-014",
+      "category": "Branding",
+      "title": "Proposta de Valor Única",
+      "prompt": "Crie 5 variações de Unique Value Proposition para [PRODUTO/MARCA] seguindo: Para [público-alvo] que [problema], [nome] é [categoria] que [benefício único]. Diferente de [alternativa], nosso produto [diferença principal].",
+      "example": "\"Para arquitetos que perdem horas com renders medíocres, Prompts Pro é o único pack que gera imagens fotorrealistas em 30 segundos. Diferente de cursos caros, você começa a usar em 5 minutos.\""
+    },
+    {
+      "id": "MKT-015",
+      "category": "Branding",
+      "title": "Tom de Voz da Marca",
+      "prompt": "Defina o tom de voz de marca para [NICHO] com: 3 características principais, exemplos de DO (3 frases no tom correto), exemplos de DON'T (3 frases a evitar), vocabulário recomendado (15 palavras), vocabulário proibido (10 palavras).",
+      "example": "Características: Profissional mas acessível, direto ao ponto, inspirador. DO: \"Vamos lá.\" DON'T: \"Gostaríamos de informar...\""
+    },
+    {
+      "id": "MKT-016",
+      "category": "Copywriting",
+      "title": "Gatilhos Mentais Combo",
+      "prompt": "Crie copy usando os 6 gatilhos mentais principais para [PRODUTO]: Escassez (quantidade limitada), Urgência (tempo), Prova Social (números/testemunhos), Autoridade (credibilidade), Reciprocidade (bônus), Compromisso (garantia). Um parágrafo por gatilho.",
+      "example": "Escassez: \"Apenas 50 unidades neste lote...\" Urgência: \"Oferta termina em 48h...\""
+    },
+    {
+      "id": "MKT-017",
+      "category": "Copywriting",
+      "title": "Storytelling de Vendas",
+      "prompt": "Escreva uma história de transformação em 5 atos para [PRODUTO]: 1) Personagem normal, 2) Problema/incidente, 3) Busca de solução, 4) Descoberta do produto, 5) Resultado/transformação. Use detalhes sensoriais e emoções específicas.",
+      "example": "\"Maria era arquiteta talentosa mas seus renders...\""
+    },
+    {
+      "id": "MKT-018",
+      "category": "Anúncios",
+      "title": "Copy Google Ads",
+      "prompt": "Crie 5 anúncios para Google Ads para [PRODUTO/PALAVRA-CHAVE] com: Headline 1 (30 chars), Headline 2 (30), Headline 3 (30), Description 1 (90), Description 2 (90), Path 1/2. Foco em CTR e Quality Score.",
+      "example": "H1: Prompts Midjourney Arquitetura | H2: Renders em 30 Segundos | H3: Garantia 7 Dias"
+    },
+    {
+      "id": "MKT-019",
+      "category": "Anúncios",
+      "title": "Criativos Visuais (Descrição)",
+      "prompt": "Descreva 10 conceitos de imagens para anúncios de [PRODUTO]: tipo de imagem, elemento principal, texto na imagem (máx 5 palavras), paleta de cores, emoção transmitida. Formato: antes/depois, resultado, lifestyle, etc.",
+      "example": \"Imagem: Split screen. Esquerda: render ruim/sem graça. Direita: render profissional. Texto: 'Em 30s'. Cores: Azul escuro + dourado.\"
+    },
+    {
+      "id": "MKT-020",
+      "category": "Estratégia",
+      "title": "Funil de Vendas Completo",
+      "prompt": "Mapeie um funil de vendas completo de 5 etapas para [PRODUTO]: Topo (consciência - conteúdo), Meio (consideração - lead magnet), Fundo (decisão - oferta), Pós-venda (satisfação - entrega), Retenção (recorrência - novos produtos). Ações específicas por etapa.",
+      "example": "Topo: Posts educativos sobre IA. Meio: Ebook gratuito. Fundo: Venda do pack."
+    },
+    {
+      "id": "MKT-021",
+      "category": "Estratégia",
+      "title": "Parcerias e Afiliados",
+      "prompt": "Identifique 10 potenciais parceiros/afiliados para [PRODUTO] com: perfil do parceiro, tamanho estimado de audiência, proposta de valor para eles, comissão sugerida (30-50%), abordagem inicial (mensagem).",
+      "example": "Parceiro: Influenciadores de arquitetura no Instagram (10k-100k). Proposta: 40% comissão."
+    },
+    {
+      "id": "MKT-022",
+      "category": "Produto",
+      "title": "Estrutura de Oferta Irresistível",
+      "prompt": "Crie uma oferta em camadas para [PRODUTO] com: Produto Principal (R$ X), Order Bump (complemento rápido +R$ Y), Upsell 1 (produto maior +R$ Z), Upsell 2 (serviço/assinatura +R$ W), Downsell (opção reduzida). Preços e descrições.",
+      "example": "Principal: Pack 25 prompts R$ 47. Bump: +10 prompts bônus R$ 17. Upsell: Mentoria R$ 197."
+    },
+    {
+      "id": "MKT-023",
+      "category": "Produto",
+      "title": "Nome de Produto/Marca",
+      "prompt": "Gere 15 opções de nome para [PRODUTO] categorizadas em: Descritivos (diz o que é), Evocativos (transmite sentimento), Neologismos (palavras inventadas), Compostos (duas palavras), Abreviados. Verifique disponibilidade mental.",
+      "example": "Descritivo: Prompts Pro Arquitetura. Evocativo: RenderMaster. Neologismo: ArchiFlow."
+    },
+    {
+      "id": "MKT-024",
+      "category": "Redes Sociais",
+      "title": "Bio Perfeita Instagram",
+      "prompt": "Crie 5 variações de bio para Instagram para [NICHO/MARCA] usando: Linha 1 (quem você ajuda), Linha 2 (como ajuda), Linha 3 (prova social/resultado), Linha 4 (CTA + link). Inclua emoji estratégicos.",
+      "example": "🏠 Ajudo arquitetos a criarem renders profissionais\n⚡ Em 30s com IA\n📈 +500 arquitetos transformados\n👇 Pack de prompts R$ 47"
+    },
+    {
+      "id": "MKT-025",
+      "category": "Redes Sociais",
+      "title": "Carrossel Viral",
+      "prompt": "Estruture um carrossel de 10 slides para Instagram sobre [TEMA] com: Slide 1 (gancho/guardar), Slides 2-9 (conteúdo educativo sequencial), Slide 10 (CTA seguir/compartilhar). Texto para cada slide.",
+      "example": "S1: 'Salve isso!' S2-9: '5 prompts que mudaram minha carreira'. S10: 'Qual você vai usar primeiro? Comenta!'"
+    }
+  ]
+}

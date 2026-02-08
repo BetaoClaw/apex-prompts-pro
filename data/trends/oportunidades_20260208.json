@@ -1,0 +1,182 @@
+{
+  "data_geracao": "2026-02-08",
+  "agente": "AGENT-SCOUT",
+  "missao": "Identificar oportunidades de monetização de alta margem com $10 USD",
+  "threshold_ice_minimo": 6.0,
+  "oportunidades": [
+    {
+      "rank": 1,
+      "nome": "Prompts Especializados para AI (Midjourney/ChatGPT)",
+      "categoria": "Ativos Digitais",
+      "descricao": "Criar e vender pacotes de prompts otimizados para nichos específicos (arquitetura, moda, produtos, avatares). Mercado aquecido com alta demanda de criadores de conteúdo.",
+      "dor_urgente": "Usuários pagam por prompts testados que economizam horas de tentativa e erro",
+      "ice_score": {
+        "impact": 8.5,
+        "confidence": 8.0,
+        "ease": 9.0,
+        "total": 8.45
+      },
+      "custo_entrada_usd": 0,
+      "tempo_implementacao": "2-4 horas",
+      "receita_projetada_72h": "$15-50",
+      "receita_projetada_30d": "$100-500",
+      "canais_distribuicao": [
+        "PromptBase",
+        "Gumroad",
+        "Twitter/X",
+        "Reddit (r/midjourney, r/ChatGPT)",
+        "Discord communities"
+      ],
+      "keywords_busca": ["prompts midjourney", "chatgpt prompts", "ai prompts pack"],
+      "provas_sociais": "PromptBase tem prompts vendendo $2-10 cada, top sellers com 1000+ vendas"
+    },
+    {
+      "rank": 2,
+      "nome": "Templates Notion/Obsidian para Produtividade",
+      "categoria": "Ativos Digitais",
+      "descricao": "Templates prontos para freelancer, estudantes, creators: sistema de produtividade, financeiro, gestão de projetos. Alto valor percebido, baixo custo de produção.",
+      "dor_urgente": "Pessoas querem sistemas prontos sem configurar do zero",
+      "ice_score": {
+        "impact": 7.5,
+        "confidence": 8.5,
+        "ease": 9.0,
+        "total": 8.13
+      },
+      "custo_entrada_usd": 0,
+      "tempo_implementacao": "3-5 horas",
+      "receita_projetada_72h": "$10-40",
+      "receita_projetada_30d": "$80-400",
+      "canais_distribuicao": [
+        "Gumroad",
+        "Notion Marketplace",
+        "Twitter/X",
+        "Reddit (r/Notion, r/productivity)",
+        "Product Hunt"
+      ],
+      "keywords_busca": ["notion template", "productivity system", "second brain template"],
+      "provas_sociais": "Top templates no Gumroad vendem $10-50, alguns creators faturam $10k+/mês"
+    },
+    {
+      "rank": 3,
+      "nome": "Mini-Guia/Mini-ebook 'Como Fazer X' (5-15 páginas)",
+      "categoria": "Ativos Digitais",
+      "descricao": "Guias ultra-específicos resolvendo problemas pontuais. Formato curto, direto, sem enrolação. Ex: 'Como configurar X em 10 minutos', 'Checklist Y completo'.",
+      "dor_urgente": "Informação dispersa, pessoas pagam por compilado direto e acionável",
+      "ice_score": {
+        "impact": 7.0,
+        "confidence": 8.0,
+        "ease": 8.5,
+        "total": 7.73
+      },
+      "custo_entrada_usd": 0,
+      "tempo_implementacao": "4-6 horas",
+      "receita_projetada_72h": "$10-35",
+      "receita_projetada_30d": "$60-300",
+      "canais_distribuicao": [
+        "Gumroad",
+        "Payhip",
+        "Twitter/X threads com CTA",
+        "Reddit (subreddits de nicho)",
+        "Newsletter (Substack)"
+      ],
+      "keywords_busca": ["how to guide", "tutorial ebook", "quick start guide"],
+      "provas_sociais": "Mini-guias de $5-15 vendem bem no Twitter/Gumroad com audiência pequena"
+    },
+    {
+      "rank": 4,
+      "nome": "Serviço de Scraping/API Simples para Nicho Específico",
+      "categoria": "Serviços Automatizados",
+      "descricao": "Criar scraper/API que coleta dados de nicho específico (preços, leads, conteúdo). Ex: preços de GPUs, vagas de emprego remoto, imóveis. Vender acesso ou dados.",
+      "dor_urgente": "Empresas/pessoas precisam de dados estruturados sem ter expertise técnica",
+      "ice_score": {
+        "impact": 8.0,
+        "confidence": 6.5,
+        "ease": 7.0,
+        "total": 7.33
+      },
+      "custo_entrada_usd": 0,
+      "tempo_implementacao": "5-8 horas",
+      "receita_projetada_72h": "$0-20",
+      "receita_projetada_30d": "$100-600",
+      "canais_distribuicao": [
+        "Twitter/X (comunidade dev)",
+        "IndieHackers",
+        "Reddit (r/webscraping, nicho alvo)",
+        "Discord (servidores de nicho)",
+        "Email direto para empresas pequenas"
+      ],
+      "keywords_busca": ["data scraping service", "api data", "lead generation tool"],
+      "provas_sociais": "Scrapers de nicho vendem assinaturas $10-50/mês no Gumroad/Payhip"
+    },
+    {
+      "rank": 5,
+      "nome": "Landing Page/Site Estático para Negócios Locais",
+      "categoria": "Serviços Automatizados",
+      "descricao": "Oferecer criação de landing pages simples para pequenos negócios (restaurantes, profissionais liberais) usando templates pré-fabricados. Cobrar valor simbólico inicial + upsell.",
+      "dor_urgente": "Pequenos negócios precisam de presença online rápida e barata",
+      "ice_score": {
+        "impact": 7.0,
+        "confidence": 7.0,
+        "ease": 7.5,
+        "total": 7.13
+      },
+      "custo_entrada_usd": 0,
+      "tempo_implementacao": "4-6 horas por site",
+      "receita_projetada_72h": "$20-60",
+      "receita_projetada_30d": "$150-500",
+      "canais_distribuicao": [
+        "Facebook Groups (comunidades locais)",
+        "WhatsApp Business",
+        "Google Meu Negócio (contato direto)",
+        "Instagram DM",
+        "Indicações"
+      ],
+      "keywords_busca": ["landing page service", "small business website", "local business online"],
+      "provas_sociais": "Landing pages simples vendem $50-200 no mercado freelancer"
+    }
+  ],
+  "analise_mercado": {
+    "observacoes_gerais": [
+      "Mercado de ativos digitais (prompts, templates, guias) está em expansão acelerada em 2025",
+      "Criadores de conteúdo pagam por produtividade e automação",
+      "Nichos B2B (produtividade, desenvolvimento) têm maior ticket médio",
+      "Plataformas como Gumroad facilitam distribuição com 0 custo inicial",
+      "Comunidades no Discord/Reddit são canais de distribuição subestimados"
+    ],
+    "oportunidades_descartadas": [
+      {
+        "nome": "Dropshipping",
+        "motivo": "Custo de entrada alto (ads), competição intensa, margem baixa"
+      },
+      {
+        "nome": "Crypto/Trading",
+        "motivo": "Alto risco, regulamentação, não é garantido"
+      },
+      {
+        "nome": "Curso online completo",
+        "motivo": "Tempo de produção alto (>20h), saturação de mercado"
+      }
+    ]
+  },
+  "recomendacoes_execucao": {
+    "ordem_prioridade": [
+      "1. Criar 1 pacote de prompts especializados e listar no PromptBase + Gumroad",
+      "2. Criar 1 template Notion para nicho específico (freelancers/estudantes)",
+      "3. Promover ambos no Twitter/X e subreddits relevantes",
+      "4. Usar receita inicial para validar ideia de scraper/nicho específico"
+    ],
+    "ferramentas_gratuitas": [
+      "Gumroad (vendas, 10% comissão)",
+      "Canva (design de capas/mockups)",
+      "Google Docs/Notion (criação de conteúdo)",
+      "Twitter/X (distribuição orgânica)",
+      "Reddit (comunidades de nicho)"
+    ],
+    "metricas_sucesso_72h": {
+      "impressoes": ">500 em posts/promoções",
+      "cliques": ">50 para página de produto",
+      "vendas": ">=1 venda valida conceito"
+    }
+  },
+  "notas_agente": "Todas as oportunidades validadas têm ICE Score >6.0 e custo de entrada $0. Foco em ativos digitais por serem escaláveis e terem margem próxima de 100%. Mercado de prompts/templates está no 'sweet spot' de demanda crescente e pouca oferta de qualidade."
+}

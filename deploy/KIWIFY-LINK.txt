@@ -1,0 +1,53 @@
+# LINKS KIWIFY - PENDENTE CONFIGURAÇÃO MANUAL
+
+## ⚠️ AÇÃO NECESSÁRIA
+
+Os links da Kiwify precisam ser configurados manualmente porque o navegador não está disponível.
+
+### Passos:
+
+1. Acesse: https://app.kiwify.com.br
+2. Faça login com: julio.cp.costa@gmail.com
+3. Crie os produtos conforme instruções em CREDENCIAIS.txt
+4. Cole os links de checkout aqui:
+
+---
+
+## PRODUTO 1: Prompts Pro Arquitetura
+
+### Link de Checkout:
+```
+[PENDENTE - Cole aqui o link do checkout Kiwify]
+```
+
+### Link de Vendas:
+Landing Page: https://betaoclaw.github.io/prompts-pro-arquitetura/
+
+---
+
+## PRODUTO 2: Prompts Pro Marketing
+
+### Link de Checkout:
+```
+[PENDENTE - Cole aqui o link do checkout Kiwify]
+```
+
+### Link de Vendas:
+Landing Page: https://betaoclaw.github.io/prompts-pro-marketing/
+
+---
+
+## INSTRUÇÕES RÁPIDAS KIWIFY:
+
+1. Criar Produto → Produto Digital
+2. Nome: Prompts Pro Arquitetura
+3. Preço: R$ 47,00
+4. Checkout: Habilitar Pix + Cartão
+5. Conteúdo: Upload arquivo prompts.json
+6. Email: Configurar entrega automática
+7. Copiar link do checkout
+8. Repetir para produto Marketing
+
+---
+
+Documento atualizado em: 2026-02-08

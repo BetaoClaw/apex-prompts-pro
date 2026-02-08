@@ -1,0 +1,11 @@
+{
+  "cartao": {
+    "titular": "Julio C P Costa",
+    "numero": "2227 6311 5348 9161",
+    "validade": "02/34",
+    "cvv": "580",
+    "saldo_brl": 37.00,
+    "uso": "Investimento em ferramentas de marketing digital"
+  },
+  "nota": "Cartão autorizado para uso em operações APEX. Saldo de R$ 37,00 para testes de tráfego pago se necessário."
+}

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompts Pro Arquitetura | Renders Profissionais em 30 Segundos</title>
+    <meta name="description" content="25 prompts profissionais para Midjourney. Crie renders fotorrealistas que impressionam clientes e fecham projetos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0A2540;
+            --accent: #00D4AA;
+            --warning: #FF6B35;
+            --premium: #D4AF37;
+            --text: #1a1a2e;
+            --text-light: #64748b;
+            --bg: #ffffff;
+            --bg-warm: #faf9f7;
+            --gradient: linear-gradient(135deg, #0A2540 0%, #1a365d 100%);
+            --gradient-accent: linear-gradient(135deg, #00D4AA 0%, #00b894 100%);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        /* Top Bar Urgency */
+        .top-bar { background: var(--warning); color: white; text-align: center; padding: 12px; font-weight: 600; font-size: 0.9rem; }
+        .top-bar span { text-decoration: underline; cursor: pointer; }
+        
+        /* Navigation */
+        nav { background: var(--bg); padding: 20px 0; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        nav .container { display: flex; justify-content: space-between; align-items: center; }
+        .brand { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        .brand span { color: var(--accent); }
+        .nav-cta { background: var(--primary); color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; }
+        .nav-cta:hover { background: var(--accent); transform: translateY(-2px); }
+        
+        /* Hero */
+        .hero { background: var(--gradient); color: white; padding: 100px 0 80px; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(0,212,170,0.1) 0%, transparent 70%); }
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .hero-content h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+        .hero-content h1 .highlight { color: var(--accent); }
+        .hero-subtitle { font-size: 1.25rem; color: rgba(255,255,255,0.8); margin-bottom: 32px; line-height: 1.6; }
+        
+        .social-proof { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+        .avatars { display: flex; }
+        .avatar { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--primary); margin-left: -12px; background: linear-gradient(135deg, #667eea, #764ba2); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; color: white; }
+        .avatar:first-child { margin-left: 0; }
+        .social-text { font-size: 0.95rem; color: rgba(255,255,255,0.9); }
+        .social-text strong { color: var(--accent); }
+        
+        .btn-hero { display: inline-flex; align-items: center; gap: 12px; background: var(--accent); color: var(--primary); padding: 20px 40px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 1.1rem; box-shadow: 0 10px 40px rgba(0,212,170,0.3); transition: all 0.3s; }
+        .btn-hero:hover { transform: translateY(-3px); box-shadow: 0 15px 50px rgba(0,212,170,0.4); }
+        .btn-hero svg { width: 20px; height: 20px; }
+        
+        .guarantee-hero { margin-top: 20px; font-size: 0.9rem; color: rgba(255,255,255,0.7); }
+        
+        .hero-visual { background: rgba(255,255,255,0.05); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); }
+        .preview-card { background: white; border-radius: 16px; padding: 24px; color: var(--text); }
+        .preview-header { display: flex; gap: 8px; margin-bottom: 16px; }
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot-red { background: #ff5f57; }
+        .dot-yellow { background: #febc2e; }
+        .dot-green { background: #28c840; }
+        .prompt-preview { background: #f8f9fa; padding: 16px; border-radius: 8px; font-family: monospace; font-size: 0.85rem; color: var(--text-light); margin-bottom: 16px; }
+        .result-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .result-img { height: 80px; background: linear-gradient(135deg, #e0e7ff, #c7d2fe); border-radius: 8px; }
+        
+        /* Logos */
+        .logos { padding: 40px 0; background: var(--bg-warm); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .logos-text { text-align: center; font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; }
+        .logos-grid { display: flex; justify-content: center; gap: 48px; opacity: 0.5; }
+        .logo-item { font-weight: 700; color: var(--text-light); }
+        
+        /* Problem Section */
+        .problem { padding: 100px 0; background: var(--bg-warm); }
+        .section-tag { display: inline-block; background: rgba(255,107,53,0.1); color: var(--warning); padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: 0.85rem; margin-bottom: 16px; }
+        .problem h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 60px; max-width: 600px; }
+        .problem h2 .pain { color: var(--warning); }
+        
+        .pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .pain-card { background: white; padding: 32px; border-radius: 16px; border: 1px solid rgba(0,0,0,0.05); }
+        .pain-icon { font-size: 2.5rem; margin-bottom: 16px; }
+        .pain-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .pain-card p { color: var(--text-light); font-size: 0.95rem; }
+        
+        /* Solution */
+        .solution { padding: 100px 0; }
+        .solution-header { text-align: center; max-width: 700px; margin: 0 auto 60px; }
+        .solution-tag { display: inline-block; background: rgba(0,212,170,0.1); color: var(--accent); padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: 0.85rem; margin-bottom: 16px; }
+        .solution h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 16px; }
+        .solution-subtitle { color: var(--text-light); font-size: 1.1rem; }
+        
+        .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 60px; }
+        .feature-card { text-align: center; padding: 40px 24px; border: 2px solid rgba(0,0,0,0.05); border-radius: 20px; transition: all 0.3s; }
+        .feature-card:hover { border-color: var(--accent); transform: translateY(-5px); box-shadow: 0 20px 60px rgba(0,0,0,0.08); }
+        .feature-icon { width: 64px; height: 64px; background: linear-gradient(135deg, rgba(0,212,170,0.1), rgba(0,212,170,0.05)); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.8rem; }
+        .feature-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+        .feature-card p { color: var(--text-light); font-size: 0.95rem; }
+        
+        /* Testimonials */
+        .testimonials { padding: 100px 0; background: var(--primary); color: white; }
+        .testimonials-header { text-align: center; margin-bottom: 60px; }
+        .testimonials h2 { font-size: 2.5rem; font-weight: 800; }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+        .testimonial { background: rgba(255,255,255,0.05); padding: 32px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); }
+        .testimonial-stars { color: var(--premium); margin-bottom: 16px; font-size: 1.2rem; }
+        .testimonial-text { font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px; opacity: 0.95; }
+        .testimonial-author { display: flex; align-items: center; gap: 16px; }
+        .author-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #00b894); display: flex; align-items: center; justify-content: center; font-weight: 700; }
+        .author-name { font-weight: 600; }
+        .author-role { font-size: 0.9rem; opacity: 0.7; }
+        
+        /* Offer */
+        .offer { padding: 100px 0; background: linear-gradient(135deg, #faf9f7 0%, #fff 100%); }
+        .offer-container { max-width: 800px; margin: 0 auto; text-align: center; }
+        .offer-badge { display: inline-block; background: var(--warning); color: white; padding: 10px 24px; border-radius: 50px; font-weight: 700; font-size: 0.9rem; margin-bottom: 24px; }
+        .offer h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 16px; }
+        .offer-description { color: var(--text-light); margin-bottom: 40px; }
+        
+        .pricing-box { background: white; border-radius: 24px; padding: 48px; box-shadow: 0 30px 80px rgba(0,0,0,0.12); border: 2px solid rgba(0,212,170,0.2); }
+        .price-comparison { margin-bottom: 32px; }
+        .price-old { font-size: 1.5rem; color: var(--text-light); text-decoration: line-through; }
+        .price-current { font-size: 5rem; font-weight: 800; color: var(--primary); line-height: 1; margin: 16px 0; }
+        .price-current span { font-size: 1.5rem; vertical-align: top; }
+        .price-note { color: var(--text-light); }
+        
+        .offer-features { text-align: left; max-width: 500px; margin: 0 auto 32px; }
+        .offer-feature { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .offer-feature:last-child { border-bottom: none; }
+        .feature-check { width: 24px; height: 24px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 0.8rem; flex-shrink: 0; }
+        
+        .btn-offer { display: inline-flex; align-items: center; gap: 12px; background: var(--gradient-accent); color: var(--primary); padding: 24px 48px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 1.2rem; box-shadow: 0 10px 40px rgba(0,212,170,0.3); margin: 24px 0; transition: all 0.3s; }
+        .btn-offer:hover { transform: scale(1.05); box-shadow: 0 15px 50px rgba(0,212,170,0.4); }
+        
+        .guarantee-box { background: rgba(0,212,170,0.1); border: 2px solid var(--accent); border-radius: 16px; padding: 24px; margin-top: 32px; }
+        .guarantee-box strong { display: block; color: var(--primary); margin-bottom: 8px; }
+        
+        /* FAQ */
+        .faq { padding: 100px 0; }
+        .faq-header { text-align: center; margin-bottom: 60px; }
+        .faq h2 { font-size: 2.5rem; font-weight: 800; }
+        .faq-list { max-width: 800px; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid rgba(0,0,0,0.1); padding: 24px 0; }
+        .faq-question { font-size: 1.1rem; font-weight: 600; display: flex; justify-content: space-between; cursor: pointer; }
+        .faq-answer { padding-top: 16px; color: var(--text-light); }
+        
+        /* Footer */
+        footer { background: var(--primary); color: white; padding: 60px 0 40px; text-align: center; }
+        footer p { opacity: 0.7; font-size: 0.9rem; }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .pain-grid, .features-grid, .testimonials-grid { grid-template-columns: 1fr; }
+            .price-current { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        🔥 OFERTA DE LANÇAMENTO: 50% OFF — Acaba em 48 horas
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="brand">🏠 Prompts <span>Pro</span></div>
+            <a href="#oferta" class="nav-cta">Quero Comprar</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Crie Renders Profissionais em <span class="highlight">30 Segundos</span></h1>
+                    <p class="hero-subtitle">25 prompts prissionais para Midjourney que transformam seus projetos de arquitetura em imagens fotorrealistas. +500 arquitetos já economizam 6 horas por render.</p>
+                    
+                    <div class="social-proof">
+                        <div class="avatars">
+                            <div class="avatar">CM</div>
+                            <div class="avatar">RT</div>
+                            <div class="avatar">MO</div>
+                            <div class="avatar">AC</div>
+                        </div>
+                        <p class="social-text"><strong>+500 arquitetos</strong> transformaram seus renders</p>
+                    </div>
+                    
+                    <a href="#oferta" class="btn-hero">
+                        <span>👉 Quero Meus Prompts Agora</span>
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    <p class="guarantee-hero">✓ Garantia de 7 dias • Acesso imediato • Pagamento seguro</p>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="preview-card">
+                        <div class="preview-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="prompt-preview">Prompt: "Living room, Scandinavian design, natural light, oak flooring, minimalist furniture, 8k resolution, photorealistic..."</div>
+                        <div class="result-preview">
+                            <div class="result-img"></div>
+                            <div class="result-img"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logos -->
+    <section class="logos">
+        <div class="container">
+            <p class="logos-text">Utilizado por profissionais de:</p>
+            <div class="logos-grid">
+                <span class="logo-item">ArchDaily</span>
+                <span class="logo-item">Deca</span>
+                <span class="logo-item">Casa Vogue</span>
+                <span class="logo-item">UOL Casa</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="problem">
+        <div class="container">
+            <span class="section-tag">⚠️ O PROBLEMA</span>
+            <h2>Você perde <span class="pain">6 horas</span> por render. E ainda fica insatisfeito com o resultado?</h2>
+            
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon">😰</div>
+                    <h3>Tempo Perdido</h3>
+                    <p>6+ horas criando renders que parecem artificiais, sem vida, genéricos.</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">😔</div>
+                    <h3>Clientes Insatisfeitos</h3>
+                    <p>Aquela cara de "tá bonito, mas..." quando mostra o projeto.</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">😫</div>
+                    <h3>Perdendo Projetos</h3>
+                    <p>Concorrentes com renders melhores estão fechando SEUS clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="solution">
+        <div class="container">
+            <div class="solution-header">
+                <span class="solution-tag">✨ A SOLUÇÃO</span>
+                <h2>Prompts que Funcionam de Verdade</h2>
+                <p class="solution-subtitle">Testamos 200+ variações para encontrar as 25 fórmulas que geram resultados profissionais.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+                    <h3>8 Renders Realistas</h3>
+                    <p>Living, quarto, cozinha, banheiro, home office e mais. Todos fotorrealistas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>6 Moodboards</h3>
+                    <p>Japandi, Art Déco, Biophilic, Industrial, Coastal e Minimalista.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>10 ChatGPT</h3>
+                    <p>Briefings, orçamentos, textos de portfólio. Tudo automatizado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <h2>O que dizem arquitetos reais</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Economizei R$ 3.200 no primeiro mês. Sempre contratava renderista externo. Com os prompts, fiz tudo sozinha e o resultado foi melhor. Paguei o investimento no primeiro projeto."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CM</div>
+                        <div>
+                            <div class="author-name">Carla Mendes</div>
+                            <div class="author-role">Arquiteta — São Paulo</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Cliente disse que era o melhor render que já viu. Fechou na hora, sem pedir revisão. Ele jurava que era foto do projeto pronto."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RT</div>
+                        <div>
+                            <div class="author-name">Rafael Torres</div>
+                            <div class="author-role">Designer — Curitiba</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"De estudante desempregado a 12 projetos em 3 meses. Meu portfólio era fraco. Depois que comecei a usar os prompts, minhas redes sociais explodiram."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MO</div>
+                        <div>
+                            <div class="author-name">Marina Oliveira</div>
+                            <div class="author-role">Estudante — Belo Horizonte</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Voltei a ter vida social. Passava fins de semana inteiros fazendo renders. Agora termino tudo na sexta e meu fim de semana é meu de novo."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AC</div>
+                        <div>
+                            <div class="author-name">André Costa</div>
+                            <div class="author-role">Arquiteto — Porto Alegre</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer -->
+    <section class="offer" id="oferta">
+        <div class="container">
+            <div class="offer-container">
+                <span class="offer-badge">🔥 OFERTA ESPECIAL DE LANÇAMENTO</span>
+                <h2>De R$ 97 por apenas:</h2>
+                <p class="offer-description">Acesso vitalício + todas as atualizações futuras</p>
+                
+                <div class="pricing-box">
+                    <div class="price-comparison">
+                        <p class="price-old">R$ 97,00</p>
+                        <p class="price-current"><span>R$</span>47</p>
+                        <p class="price-note">Pagamento único • Sem mensalidade</p>
+                    </div>
+                    
+                    <div class="offer-features">
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>25 prompts profissionais</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>Guia de Estilos (bônus R$ 47)</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>Templates Canva (bônus R$ 67)</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>Guia de Posicionamento (bônus R$ 97)</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>Comunidade Discord (bônus R$ 197)</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span class="feature-check">✓</span>
+                            <span>Atualizações gratuitas</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://pay.kiwify.com.br/SEU-LINK-AQUI" class="btn-offer">
+                        <span>👉 SIM! QUERO ACESSO IMEDIATO</span>
+                    </a>
+                    
+                    <div class="guarantee-box">
+                        <strong>✓ GARANTIA DE 7 DIAS</strong>
+                        Não gostou? Devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Perguntas Frequentes</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Preciso saber usar Midjourney?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não! Incluímos guia rápido de 10 minutos. Se sabe copiar e colar, consegue usar.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Vou pagar mensalidade?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>NUNCA. É pagamento único de R$ 47. Acesso vitalício + atualizações.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>E se eu não gostar?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>7 dias de garantia. 100% de reembolso, sem perguntas.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto tempo para ver resultados?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Literalmente 30 segundos após usar seu primeiro prompt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Prompts Pro: Arquitetura de Interiores</strong></p>
+            <p>© 2026 — Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>

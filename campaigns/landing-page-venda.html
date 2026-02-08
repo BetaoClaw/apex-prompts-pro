@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompts Pro: Arquitetura de Interiores</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #fff; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Hero */
+        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 20px; text-align: center; }
+        .badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 50px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; font-weight: 800; }
+        .hero p { font-size: 22px; opacity: 0.95; max-width: 600px; margin: 0 auto; }
+        
+        /* Features */
+        .section { padding: 80px 20px; }
+        .section.alt { background: #f8f9fa; }
+        .section h2 { text-align: center; font-size: 36px; margin-bottom: 50px; color: #1a1a2e; }
+        
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .feature { background: white; padding: 40px 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); text-align: center; transition: transform 0.3s; }
+        .feature:hover { transform: translateY(-5px); }
+        .feature-icon { font-size: 50px; margin-bottom: 20px; }
+        .feature h3 { font-size: 20px; margin-bottom: 12px; color: #667eea; }
+        .feature p { color: #666; font-size: 15px; }
+        
+        /* Lista */
+        .lista { background: white; padding: 40px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .lista h3 { color: #667eea; margin-bottom: 20px; font-size: 22px; }
+        .lista ul { list-style: none; }
+        .lista li { padding: 12px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; }
+        .lista li:last-child { border-bottom: none; }
+        .lista li::before { content: "✓"; color: #27ca40; font-weight: bold; margin-right: 12px; }
+        
+        /* Pricing */
+        .pricing { background: #1a1a2e; color: white; padding: 80px 20px; text-align: center; }
+        .price-label { font-size: 18px; opacity: 0.8; margin-bottom: 10px; }
+        .price-old { font-size: 28px; text-decoration: line-through; opacity: 0.5; }
+        .price-new { font-size: 72px; font-weight: 800; margin: 20px 0; color: #fff; }
+        .price-new span { font-size: 32px; vertical-align: super; }
+        .price-note { font-size: 16px; opacity: 0.9; margin-bottom: 30px; }
+        
+        .btn { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 24px 60px; border-radius: 50px; text-decoration: none; font-size: 20px; font-weight: 700; margin-top: 20px; box-shadow: 0 8px 30px rgba(102,126,234,0.4); transition: all 0.3s; border: none; cursor: pointer; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(102,126,234,0.5); }
+        
+        .guarantee { margin-top: 30px; font-size: 15px; opacity: 0.8; }
+        .guarantee svg { width: 20px; height: 20px; vertical-align: middle; margin-right: 8px; }
+        
+        /* Grid */
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        /* FAQ */
+        .faq-item { background: white; padding: 25px 30px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .faq-item h4 { color: #667eea; margin-bottom: 10px; font-size: 17px; }
+        .faq-item p { color: #666; font-size: 15px; }
+        
+        /* Footer */
+        footer { background: #f8f9fa; padding: 40px 20px; text-align: center; color: #666; font-size: 14px; }
+        footer p { margin: 5px 0; }
+        
+        /* Pix section */
+        .pix-section { background: #fff; padding: 40px; border-radius: 16px; text-align: center; border: 2px dashed #667eea; }
+        .pix-section h3 { color: #667eea; margin-bottom: 15px; }
+        .pix-key { background: #f0f0f0; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 14px; margin: 15px 0; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 18px; }
+            .price-new { font-size: 48px; }
+            .btn { padding: 20px 40px; font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <div class="hero">
+        <div class="container">
+            <span class="badge">✨ 25 Prompts Profissionais</span>
+            <h1>Arquitetura de Interiores</h1>
+            <p>Crie Renders Fotorrealistas em Segundos — Mesmo Se Você Nunca Usou IA Antes</p>
+        </div>
+    </div>
+
+    <!-- Features -->
+    <div class="section">
+        <div class="container">
+            <h2>O Que Você Recebe</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🏠</div>
+                    <h3>8 Renders Realistas</h3>
+                    <p>Living, cozinha escandinava, quarto tropical, banheiro spa, home office e mais. Prontos para Midjourney v6.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3>6 Moodboards</h3>
+                    <p>Japandi, Art Déco, Biophilic, Industrial, Coastal e Tons Terrosos. Conceitos visuais completos.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🤖</div>
+                    <h3>10 Prompts ChatGPT</h3>
+                    <p>Briefings, orçamentos, textos de portfólio e especificações técnicas. Automatize seu trabalho.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detalhes -->
+    <div class="section alt">
+        <div class="container">
+            <h2>Conteúdo Completo</h2>
+            <div class="grid-2">
+                <div class="lista">
+                    <h3>🖼️ Renders Fotorrealistas</h3>
+                    <ul>
+                        <li>Living contemporâneo luxo</li>
+                        <li>Cozinha escandinava</li>
+                        <li>Quarto master tropical</li>
+                        <li>Banheiro spa minimalista</li>
+                        <li>Home office moderno</li>
+                        <li>Sala de jantar dramática</li>
+                        <li>Hall de entrada impactante</li>
+                        <li>Quarto infantil criativo</li>
+                    </ul>
+                </div>
+                <div class="lista">
+                    <h3>📝 Prompts ChatGPT</h3>
+                    <ul>
+                        <li>Descrição completa de projetos</li>
+                        <li>Listas de materiais</li>
+                        <li>Briefings criativos</li>
+                        <li>Soluções para espaços pequenos</li>
+                        <li>Especificação de mobiliário</li>
+                        <li>Textos para portfólio</li>
+                        <li>Comparação de estilos</li>
+                        <li>Gerador de prompts Midjourney</li>
+                        <li>Orçamentos estimados</li>
+                        <li>Análise de tendências</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Para quem é -->
+    <div class="section">
+        <div class="container">
+            <h2>Para Quem É</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">👨‍💼</div>
+                    <h3>Arquitetos</h3>
+                    <p>Apresente conceitos rapidamente aos clientes com renders profissionais.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👩‍🎨</div>
+                    <h3>Designers</h3>
+                    <p>Crie moodboards e apresentações visuais em minutos, não em horas.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Estudantes</h3>
+                    <p>Destaque-se nos projetos acadêmicos com visualizações profissionais.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing -->
+    <div class="pricing" id="comprar">
+        <div class="container">
+            <p class="price-label">Oferta de Lançamento</p>
+            <p class="price-old">De R$ 97,00</p>
+            <p class="price-new"><span>R$</span>47,00</p>
+            <p class="price-note">Pagamento único • Acesso imediato • 7 dias de garantia</p>
+            
+            <a href="#pagamento" class="btn" onclick="document.getElementById('pagamento').scrollIntoView({behavior: 'smooth'}); return false;">👉 Comprar Agora via Pix</a>
+            
+            <p class="guarantee">
+                ✅ Garantia de 7 dias — Não gostou? Devolvemos 100% do seu dinheiro
+            </p>
+            
+            <div id="pagamento" style="margin-top: 40px; background: rgba(255,255,255,0.1); padding: 30px; border-radius: 16px;">
+                <h3 style="margin-bottom: 15px;">💳 Pagamento via Pix</h3>
+                <p style="opacity: 0.9; margin-bottom: 15px;">Valor: <strong>R$ 47,00</strong></p>
+                <div style="background: rgba(0,0,0,0.3); padding: 15px; border-radius: 8px; font-family: monospace; font-size: 14px; margin-bottom: 15px;">
+                    Chave Pix (e-mail):<br>
+                    <strong>apex.prompts.br@gmail.com</strong>
+                </div>
+                <p style="font-size: 14px; opacity: 0.9;">
+                    1️⃣ Abra seu app bancário<br>
+                    2️⃣ Escaneie o QR Code ou copie a chave<br>
+                    3️⃣ Envie R$ 47,00<br>
+                    4️⃣ Envie o comprovante para <strong>apex.prompts.br@gmail.com</strong><br>
+                    5️⃣ Receba o produto em até 10 minutos!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section alt">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-item">
+                <h4>Preciso saber usar Midjourney?</h4>
+                <p>Não! Os prompts são "copiar e colar". Incluímos instruções básicas para quem nunca usou IA.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Funciona no ChatGPT gratuito?</h4>
+                <p>Sim! Os prompts de texto funcionam em qualquer versão do ChatGPT, inclusive a gratuita.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Posso usar as imagens comercialmente?</h4>
+                <p>Sim! Você tem direito de usar todas as imagens geradas em projetos pessoais e comerciais.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Como recebo o produto?</h4>
+                <p>Imediatamente após a confirmação do pagamento. Você recebe um link para download do arquivo com todos os prompts.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Prompts Pro: Arquitetura de Interiores</strong></p>
+            <p>© 2026 — Todos os direitos reservados</p>
+            <p style="margin-top: 15px; font-size: 12px;">Este é um produto digital. Nenhum item físico será enviado.</p>
+        </div>
+    </footer>
+</body>
+</html>

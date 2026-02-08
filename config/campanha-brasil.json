@@ -1,0 +1,73 @@
+{
+  "campanha": "Lançamento Prompts Pro Brasil",
+  "status": "ativo",
+  "data_inicio": "2026-02-08",
+  "produto": {
+    "nome": "Prompts Pro: Arquitetura de Interiores",
+    "preco_brl": 47,
+    "preco_usd": 19,
+    "pagamento": {
+      "mercado_pago": "https://mpago.la/",
+      "pix": {
+        "chave": "apex.prompts@email.com",
+        "qr_code": "pendente_geracao"
+      }
+    }
+  },
+  "canais_brasil": [
+    {
+      "nome": "Twitter/X Brasil",
+      "acoes": [
+        "Postar thread de 3 tweets",
+        "Usar hashtags #arquitetura #midjourney #designdeinteriores",
+        "Horário: 12h e 18h"
+      ]
+    },
+    {
+      "nome": "LinkedIn",
+      "acoes": [
+        "Postar artigo sobre IA na arquitetura",
+        "Mencionar produtividade e resultados"
+      ]
+    },
+    {
+      "nome": "Grupos Facebook",
+      "grupos": [
+        "Arquitetura e Construção",
+        "Design de Interiores Brasil",
+        "Midjourney Brasil"
+      ]
+    },
+    {
+      "nome": "WhatsApp/Telegram",
+      "acoes": [
+        "Enviar para grupos de arquitetura",
+        "Oferecer cupom de lançamento"
+      ]
+    },
+    {
+      "nome": "Reddit",
+      "subreddits": [
+        "r/brasil",
+        "r/desenvolvimento",
+        "r/ia"
+      ]
+    }
+  ],
+  "copy_pronta": {
+    "twitter_thread": "/apex/assets/products/prompts-interiores-v1/copy-social.md",
+    "gumroad": "/apex/assets/products/prompts-interiores-v1/copy-gumroad.md",
+    "landing_page": "/apex/campaigns/landing-page-venda.html"
+  },
+  "kpis": {
+    "impressoes_meta": 1000,
+    "cliques_meta": 100,
+    "vendas_meta": 5,
+    "receita_meta_brl": 235
+  },
+  "cronograma": {
+    "dia_1": "Lançamento Twitter + LinkedIn",
+    "dia_2": "Facebook + Reddit",
+    "dia_3": "WhatsApp/Telegram grupos + Follow up"
+  }
+}

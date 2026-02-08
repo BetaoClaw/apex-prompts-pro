@@ -1,0 +1,76 @@
+{
+  "product": {
+    "name": "Prompts Pro: Arquitetura de Interiores",
+    "version": "1.0",
+    "total_prompts": 25,
+    "target_platforms": ["Midjourney", "ChatGPT", "DALL-E"],
+    "niche": "Arquitetura de Interiores & Design de Espaços"
+  },
+  "categories": [
+    {
+      "id": "renders-realistas",
+      "name": "Renders Fotorrealistas",
+      "description": "Prompts para criar imagens ultra-realistas de ambientes internos",
+      "prompts": [
+        {"id": "render-01", "title": "Living Contemporâneo Luxo", "prompt": "Photorealistic interior render, modern luxury living room, floor-to-ceiling windows with city skyline view, neutral color palette with cream and taupe, velvet sectional sofa, marble coffee table, brass accents, warm ambient lighting, 8K resolution, architectural photography style, shot on Canon EOS R5, 24mm lens, f/8, natural light streaming in, ultra-detailed textures, professional color grading --ar 16:9 --v 6 --style raw"},
+        {"id": "render-02", "title": "Cozinha Escandinava", "prompt": "Hyper-realistic Scandinavian kitchen interior, white oak cabinetry, matte black fixtures, Carrara marble island, pendant lighting by Flos, herringbone wood floors, indoor plants, morning light, cozy minimalist aesthetic, 4K architectural visualization, Unreal Engine 5, ray tracing, photorealistic materials --ar 3:2 --v 6"},
+        {"id": "render-03", "title": "Quarto Master Tropical", "prompt": "Tropical luxury master bedroom, rattan furniture, linen bedding in sage green, bamboo flooring, palm leaf prints, sheer curtains flowing, golden hour lighting, resort-style ambiance, photorealistic render, Corona Renderer, architectural digest quality, detailed textures, depth of field --ar 4:3 --v 6 --style raw"},
+        {"id": "render-04", "title": "Banheiro Spa Minimalista", "prompt": "Minimalist spa bathroom, freestanding stone bathtub, floor-to-ceiling travertine tiles, rain shower, indirect LED lighting, floating vanity, frameless mirror, zen atmosphere, architectural photography, 8K, moody lighting, high-end residential, serene and calming --ar 2:3 --v 6"},
+        {"id": "render-05", "title": "Escritório Home Office", "prompt": "Modern home office interior, walnut built-in shelving, leather executive chair, brass desk lamp, large format artwork, concrete floors with area rug, industrial chic meets mid-century, natural daylight, photorealistic 3D render, V-Ray, cinematic composition --ar 16:9 --v 6 --style raw"},
+        {"id": "render-06", "title": "Sala de Jantar Dramática", "prompt": "Dramatic dining room interior, 12-seat marble table, velvet upholstered chairs in emerald green, statement chandelier, dark walls with gold leaf details, moody lighting, architectural photography, luxury penthouse style, cinematic color grading, ultra-detailed, 8K --ar 16:9 --v 6"},
+        {"id": "render-07", "title": "Hall de Entrada Impactante", "prompt": "Grand entryway interior, double-height ceiling, sculptural staircase, statement pendant light, marble floors with brass inlay, floor mirror, console table with fresh flowers, luxury residential, architectural visualization, volumetric lighting, photorealistic, premium finish --ar 2:3 --v 6"},
+        {"id": "render-08", "title": "Quarto Infantil Criativo", "prompt": "Creative kids bedroom, built-in bunk beds with slide, pastel color palette, whimsical wallpaper, cozy reading nook, playful storage solutions, natural wood accents, soft lighting, architectural render, family-friendly design, photorealistic, cozy atmosphere --ar 4:3 --v 6"}
+      ]
+    },
+    {
+      "id": "moodboards",
+      "name": "Moodboards & Conceitos",
+      "description": "Prompts para criar moodboards e conceitos visuais de design",
+      "prompts": [
+        {"id": "mood-01", "title": "Moodboard Japandi", "prompt": "Interior design moodboard, Japandi style, neutral color palette swatches, natural materials samples, light oak wood texture, linen fabric samples, ceramic vases, minimalist furniture silhouettes, soft shadows, clean layout, Pinterest style, professional presentation board --ar 1:1 --v 6"},
+        {"id": "mood-02", "title": "Moodboard Art Déco Revival", "prompt": "Luxury interior moodboard, Art Deco revival, black and gold color scheme, geometric patterns, velvet textures, brass hardware samples, marble swatches, vintage mirror references, sophisticated layout, design presentation style, high-end residential --ar 1:1 --v 6"},
+        {"id": "mood-03", "title": "Conceito Biophilic Design", "prompt": "Biophilic design concept board, indoor jungle aesthetic, living walls, natural stone textures, rattan and bamboo materials, earth tone palette, abundant plants, sustainable materials, wellness-focused interior, professional architecture presentation --ar 16:9 --v 6"},
+        {"id": "mood-04", "title": "Moodboard Tons Terrosos", "prompt": "Earthy tones interior moodboard, terracotta and beige palette, clay textures, woven fabrics, wood grain samples, dried botanicals, Mediterranean inspired, warm and inviting, rustic elegance, designer presentation style --ar 1:1 --v 6"},
+        {"id": "mood-05", "title": "Conceito Industrial Chic", "prompt": "Industrial chic concept board, exposed brick textures, metal and wood combinations, Edison bulb lighting, leather samples, concrete finishes, vintage factory aesthetic, masculine interior style, urban loft inspiration --ar 16:9 --v 6"},
+        {"id": "mood-06", "title": "Moodboard Coastal Hampton", "prompt": "Coastal Hampton style moodboard, navy and white palette, natural rope textures, weathered wood samples, linen fabrics, seashell accents, breezy and relaxed, beach house elegance, summer home interior --ar 1:1 --v 6"}
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "Prompts ChatGPT (Texto)",
+      "description": "Prompts para geração de textos, descrições e conceitos de design",
+      "prompts": [
+        {"id": "gpt-01", "title": "Descrição de Projeto Completo", "prompt": "Atue como um arquiteto de interiores premiado. Crie uma descrição detalhada de um projeto de [TIPO DE AMBIENTE] no estilo [ESTILO DE DESIGN]. Inclua: conceito criativo, paleta de cores com códigos hex, materiais sugeridos, mobiliário principal, soluções de ilumínacao, e elementos decorativos. O espaço tem [METRAGEM]m² e o cliente deseja [OBJETIVO/PREFERÊNCIA]. Escreva de forma profissional e inspiradora, como para um portfólio de arquitetura."},
+        {"id": "gpt-02", "title": "Lista de Materiais", "prompt": "Crie uma lista completa de materiais e acabamentos para um projeto de [CÔMODO] no estilo [ESTILO]. Organize por: pisos, paredes, tetos, marcenaria, metais, ilumínacao e tecidos. Para cada item inclua: nome do material, cor/acabamento sugerido, e referência de fornecedor genérica. Considere um orçamento [NÍVEL DE ORÇAMENTO] e sustentabilidade quando possível. Formato: lista organizada e profissional."},
+        {"id": "gpt-03", "title": "Briefing Criativo", "prompt": "Gere um briefing criativo completo para um projeto de design de interiores. Dados: Cliente: [PERFIL], Ambiente: [CÔMODO], Estilo preferido: [ESTILO], Restrições: [RESTRIÇÕES]. Inclua: conceito criativo em 3 palavras-chave, referências artísticas, atmosfera desejada, soluções espaciais propostas, e justificativa das escolhas de design. Tom: profissional e criativo."},
+        {"id": "gpt-04", "title": "Soluções para Espaços Pequenos", "prompt": "Proponha 10 soluções criativas de design para otimizar um [CÔMODO] de apenas [TAMANHO]m². O objetivo é [OBJETIVO DO CLIENTE]. Inclua: móveis multifuncionais, soluções de armazenamento, truques de ilusão óptica, paleta de cores recomendada, e distribuição do layout. Seja prático e inovador, focando em maximizar espaço sem sacrificar estética."},
+        {"id": "gpt-05", "title": "Especificação de Mobiliário", "prompt": "Crie especificações técnicas para o mobiliário de um [AMBIENTE] de estilo [ESTILO]. Liste 8-10 peças essenciais incluindo: nome da peça, dimensões aproximadas, materiais recomendados, cor/acabamento, e estilo (ex: moderno, vintage, artesanal). Adicione notas sobre proporção e posicionamento ideal. Formato: tabela organizada + descrições."},
+        {"id": "gpt-06", "title": "Texto para Portfólio", "prompt": "Escreva um texto profissional para portfólio de arquitetura sobre um projeto de [TIPO] com [CARACTERÍSTICA ESPECIAL]. O texto deve ter 3 parágrafos: 1) Contexto e desafio, 2) Solução criativa e processo, 3) Resultado e impacto. Tom: sofisticado, inspirador, técnico mas acessível. Destaque a experiência do usuário e escolhas materiais."},
+        {"id": "gpt-07", "title": "Comparação de Estilos", "prompt": "Compare 3 estilos de design de interiores para um [AMBIENTE]: [ESTILO 1], [ESTILO 2], e [ESTILO 3]. Crie uma análise comparativa incluindo: características principais, paleta de cores típica, tipos de mobiliário, ilumínacao, vantagens, e ideal para que tipo de pessoa. Formato: tabela comparativa + recomendação personalizada baseada no perfil [PERFIL DO CLIENTE]."},
+        {"id": "gpt-08", "title": "Prompts Midjourney Otimizados", "prompt": "Crie 5 prompts otimizados para Midjourney v6 para gerar imagens de [TIPO DE AMBIENTE] no estilo [ESTILO]. Cada prompt deve incluir: tipo de imagem (photorealistic render), descrição detalhada do ambiente, materiais, ilumínacao, câmera/lente simulada, parâmetros --ar e --v 6. Varie entre ângulos amplos e detalhes. Prompts devem ser prontos para copiar e colar."},
+        {"id": "gpt-09", "title": "Orçamento Estimado", "prompt": "Elabore um orçamento estimado para design de interiores de um [AMBIENTE] de [TAMANHO]m² no padrão [ECONÔMICO/MÉDIO/ALTO/LUXO]. Categorize: móveis, ilumínacao, decoração, acabamentos, e mão de obra. Dê faixas de preço e alternativas para economizar. Adicione dicas de onde investir mais e onde economizar. Formato: lista detalhada com valores aproximados."},
+        {"id": "gpt-10", "title": "Análise de Tendências", "prompt": "Analise as tendências atuais de design de interiores para [ANO] focando em [CÔMODO/ESTILO]. Identifique: 5 tendências emergentes, cores do ano sugeridas, materiais em alta, movimentos sustentáveis, e previsões para os próximos 2 anos. Contextualize para o mercado [PAIS/REGIÃO] e sugira como aplicar cada tendência de forma acessível."}
+      ]
+    },
+    {
+      "id": "especializados",
+      "name": "Prompts Especializados",
+      "description": "Prompts para casos específicos e nichos",
+      "prompts": [
+        {"id": "esp-01", "title": "Design Sustentável", "prompt": "Sustainable interior design, eco-friendly materials, reclaimed wood furniture, natural fiber rugs, energy-efficient LED lighting, living moss wall, recycled glass accents, biophilic elements, zero-waste aesthetic, green building certified, photorealistic render, daylight optimization --ar 16:9 --v 6 --style raw"},
+        {"id": "esp-02", "title": "Apartamento Compacto", "prompt": "Compact apartment interior, 35 square meters studio, multifunctional furniture, murphy bed, foldable dining table, hidden storage, vertical space utilization, smart home integration, modern minimalist, space-saving solutions, architectural visualization, IKEA style efficiency --ar 16:9 --v 6"},
+        {"id": "esp-03", "title": "Restaurante Boutique", "prompt": "Boutique restaurant interior design, intimate 20-seat dining room, exposed brick walls, vintage leather banquettes, brass pendant lights, open kitchen view, warm ambient lighting, artisanal ceramics, farm-to-table aesthetic, hospitality photography style, cozy atmosphere --ar 16:9 --v 6"}
+      ]
+    }
+  ],
+  "tips": [
+    "Sempre especifique --v 6 para Midjourney para melhor qualidade",
+    "Inclua --style raw para imagens mais fotorealistas",
+    "Use --ar para controlar proporção da imagem (16:9 para widescreen, 1:1 para Instagram)",
+    "Adicione nomes de câmeras/lentes para mais realismo fotográfico",
+    "Para ChatGPT, seja específico sobre tamanho do espaço e estilo desejado",
+    "Teste variações com pequenas mudanças nas palavras-chave",
+    "Use 'architectural photography' para resultados mais profissionais",
+    "Combine estilos para criar looks únicos (ex: 'industrial scandinavian')"
+  ]
+}

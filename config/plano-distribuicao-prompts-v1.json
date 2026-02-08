@@ -1,0 +1,55 @@
+{
+  "campanha": "Lançamento Prompts Pro Arquitetura",
+  "produto": "Prompts Pro: Arquitetura de Interiores",
+  "preco": 19,
+  "objetivo": "Validar demanda com primeira venda em 72h",
+  "kpis": {
+    "impressoes": 500,
+    "cliques": 50,
+    "conversoes": 2
+  },
+  "canais": [
+    {
+      "nome": "Reddit",
+      "prioridade": "Alta",
+      "subreddits": ["r/InteriorDesign", "r/architecture", "r/midjourney", "r/ChatGPT", "r/sidehustle"],
+      "estrategia": "Soft launch em 1 subreddit por dia",
+      "copy": "Variação 2 (conversacional)"
+    },
+    {
+      "nome": "Twitter/X",
+      "prioridade": "Alta",
+      "estrategia": "Thread de 3 tweets + posts individuais",
+      "copy": "Variação 1 (thread)",
+      "frequencia": "2x ao dia"
+    },
+    {
+      "nome": "Discord",
+      "prioridade": "Média",
+      "estrategia": "Comunidades de design/arquitetura",
+      "copy": "Variação 3 (direta)"
+    }
+  ],
+  "cronograma": {
+    "dia_1": ["Post no Twitter", "Soft launch no Reddit r/midjourney"],
+    "dia_2": ["Thread completo no Twitter", "Post no Discord"],
+    "dia_3": ["Expansão Reddit (r/architecture)", "Análise de métricas"]
+  },
+  "plataformas_venda": [
+    {
+      "nome": "Gumroad",
+      "url": "https://gumroad.com",
+      "status": "Pendente setup"
+    },
+    {
+      "nome": "PromptBase",
+      "url": "https://promptbase.com",
+      "status": "Pendente setup"
+    }
+  ],
+  "ferramentas": {
+    "tracking": "Bitly (gratuito)",
+    "analytics": "Google Sheets",
+    "design": "Canva (gratuito)"
+  }
+}

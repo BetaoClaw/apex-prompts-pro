@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "product": "Planilha Controle Financeiro Pessoal PRO",
+  "description": "Dashboard completo no Google Sheets para controle de finanças, investimentos e metas",
+  "price": 47.00,
+  "currency": "BRL",
+  "includes": [
+    "Dashboard mensal automático",
+    "Controle de despesas por categoria", 
+    "Projeção de investimentos",
+    "Metas financeiras com prazos",
+    "Relatório anual completo",
+    "Gráficos visuais",
+    "Instruções em vídeo"
+  ]
+}
